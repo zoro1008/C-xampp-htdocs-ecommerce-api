@@ -70,6 +70,16 @@ API REST construida con **Laravel 12** para gestionar clientes, catálogo de pro
    - **email:** `test@example.com`
    - **password:** `password`
 
+   El seeder carga **27 productos** (tres páginas de 9 en el frontend), cada uno con su
+   fotografía en `public/images/products/`. Las imágenes las sirve esta misma API, de modo
+   que el catálogo no depende de ningún servicio externo: antes apuntaban a
+   `picsum.photos`, que devuelve fotos aleatorias sin relación con el producto, y a
+   `via.placeholder.com`, que dejó de existir y dejaba las imágenes rotas.
+
+   Son fotografías de Wikimedia Commons con licencia libre. Las licencias CC BY y CC BY-SA
+   **exigen atribuir al autor**, y esa atribución está en
+   [`public/images/products/CREDITS.md`](public/images/products/CREDITS.md).
+
 6. Generar la documentación de Swagger:
 
    ```bash
